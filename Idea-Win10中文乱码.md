@@ -5,3 +5,6 @@
 tasks.withType<JavaCompile> {
     options.encoding = "UTF-8"
 }
+4. java compiler编码
+File->Settings->Build,Execution,Deployment -> Compiler -> Java Compiler
+-encoding utf-8
