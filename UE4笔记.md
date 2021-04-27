@@ -9,9 +9,9 @@
 1. 使用CodeWorks一件配置<d>/Engine\Extras\AndroidWorks\Win64
 2. 环境变量配置
 
-  1). ANDROID_HOME(SDK路径),ANT_HOME(ant路径),NDK_ROOT,NDKROOT,JAVA_HOME,ANDROID_NDK_ROOT,GRADLE_HOME
-  2). PATH配置
-  ```
+    1). ANDROID_HOME(SDK路径),ANT_HOME(ant路径),NDK_ROOT,NDKROOT,JAVA_HOME,ANDROID_NDK_ROOT,GRADLE_HOME
+    2). PATH配置
+    ```
     F:\NVPACK\android-sdk-windows\extras\android\support;F:\NVPACK\android-sdk-windows\build-tools;F:\NVPACK\android-sdk-windows\platform-tools;F:\NVPACK\android-sdk-windows\tools;F:\NVPACK\gradle-4.1\bin;F:\NVPACK\apache-ant-1.8.2\bin;F:\NVPACK\jdk1.8.0_77\bin;
-  ```
+    ```
 ### 四. 
