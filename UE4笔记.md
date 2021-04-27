@@ -8,6 +8,7 @@
 ### 三. 打包Android
 1. 使用CodeWorks一件配置<d>/Engine\Extras\AndroidWorks\Win64
 2. 环境变量配置
+
   1). ANDROID_HOME(SDK路径),ANT_HOME(ant路径),NDK_ROOT,NDKROOT,JAVA_HOME,ANDROID_NDK_ROOT,GRADLE_HOME
   2). PATH配置
   ```
