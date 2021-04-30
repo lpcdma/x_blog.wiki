@@ -19,7 +19,7 @@
 1. 窗口模式启动游戏```.\FPSGame.exe -log -windowed resx=800 resy=400```
 2. 修改端口```-port=17777```
 3. 三种 RPC 函数区别:
-
+```
 UFUNCTION(Server, Reliable, WithValidation) 客户端请求，服务端执行。
 使用场景：涉及到数据安全的行为，比如：砍一刀扣血，扣血条件判定以及血量修改，都应该放在服务端执行。
 UFUNCTION(Client, Reliable) 服务端请求，客户端执行，也可能是服务端执行（详细描述见下文）。NM_Standalone模式下，Client函数也会执行。
@@ -30,3 +30,4 @@ NetMulticast一般可以设置为 Unreliable ，表示如果网络不通畅，�
 UFUNCTION(Client, Unreliable) 并不表示是一定在客户端执行！！！也可能是服务端执行。官方文档： Since the server can own actors itself, a “Run on Owning Client” event may actually run on the server, despite its name.
 官方文档：Multiplayer in Blueprints
 https://docs.unrealengine.com/latest/INT/Gameplay/Networking/Blueprints/index.html
+```
