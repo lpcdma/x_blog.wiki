@@ -16,3 +16,5 @@
     F:\NVPACK\android-sdk-windows\extras\android\support;F:\NVPACK\android-sdk-windows\build-tools;F:\NVPACK\android-sdk-windows\platform-tools;F:\NVPACK\android-sdk-windows\tools;F:\NVPACK\gradle-4.1\bin;F:\NVPACK\apache-ant-1.8.2\bin;F:\NVPACK\jdk1.8.0_77\bin;
     ```
 ### 四. 
+1. 窗口模式启动游戏```.\FPSGame.exe -log -windowed resx=800 resy=400```
+2. 修改端口```-port=17777```
