@@ -46,31 +46,16 @@ https://docs.unrealengine.com/latest/INT/Gameplay/Networking/Blueprints/index.ht
  	UE4Editor-Engine.dll!AActor::ProcessEvent(UFunction * Function, void * Parameters) Line 770	C++
  	UE4Editor-FPSGame.dll!AFPSCharacter::ServerFire(int x) Line 35	C++
  	UE4Editor-FPSGame.dll!AFPSCharacter::Fire() Line 72	C++
- 	[Inline Frame] UE4Editor-Engine.dll!TBaseDelegate<TTypeWrapper<void>>::Execute() Line 586	C++
- 	UE4Editor-Engine.dll!FInputActionUnifiedDelegate::Execute(const FKey Key) Line 252	C++
- 	UE4Editor-Engine.dll!UPlayerInput::ProcessInputStack(const TArray<UInputComponent *,TSizedDefaultAllocator<32>> & InputComponentStack, const float DeltaTime, const bool bGamePaused) Line 1319	C++
- 	UE4Editor-Engine.dll!APlayerController::ProcessPlayerInput(const float DeltaTime, const bool bGamePaused) Line 2477	C++
- 	UE4Editor-Engine.dll!APlayerController::TickPlayerInput(const float DeltaSeconds, const bool bGamePaused) Line 4465	C++
- 	UE4Editor-Engine.dll!APlayerController::PlayerTick(float DeltaTime) Line 2138	C++
- 	UE4Editor-Engine.dll!APlayerController::TickActor(float DeltaSeconds, ELevelTick TickType, FActorTickFunction & ThisTickFunction) Line 4611	C++
- 	UE4Editor-Engine.dll!FActorTickFunction::ExecuteTick(float DeltaTime, ELevelTick TickType, ENamedThreads::Type CurrentThread, const TRefCountPtr<FGraphEvent> & MyCompletionGraphEvent) Line 164	C++
- 	UE4Editor-Engine.dll!FTickFunctionTask::DoTask(ENamedThreads::Type CurrentThread, const TRefCountPtr<FGraphEvent> & MyCompletionGraphEvent) Line 285	C++
- 	UE4Editor-Engine.dll!TGraphTask<FTickFunctionTask>::ExecuteTask(TArray<FBaseGraphTask *,TSizedDefaultAllocator<32>> & NewTasks, ENamedThreads::Type CurrentThread) Line 847	C++
- 	[Inline Frame] UE4Editor-Core.dll!FBaseGraphTask::Execute(TArray<FBaseGraphTask *,TSizedDefaultAllocator<32>> & CurrentThread, ENamedThreads::Type) Line 514	C++
- 	UE4Editor-Core.dll!FNamedTaskThread::ProcessTasksNamedThread(int QueueIndex, bool bAllowStall) Line 686	C++
- 	UE4Editor-Core.dll!FNamedTaskThread::ProcessTasksUntilQuit(int QueueIndex) Line 583	C++
- 	[Inline Frame] UE4Editor-Core.dll!FTaskGraphImplementation::ProcessThreadUntilRequestReturn(ENamedThreads::Type CurrentThread) Line 1414	C++
- 	UE4Editor-Core.dll!FTaskGraphImplementation::WaitUntilTasksComplete(const TArray<TRefCountPtr<FGraphEvent>,TInlineAllocator<4,TSizedDefaultAllocator<32>>> & Tasks, ENamedThreads::Type CurrentThreadIfKnown) Line 1464	C++
- 	UE4Editor-Engine.dll!FTickTaskSequencer::ReleaseTickGroup(ETickingGroup WorldTickGroup, bool bBlockTillComplete) Line 557	C++
- 	UE4Editor-Engine.dll!FTickTaskManager::RunTickGroup(ETickingGroup Group, bool bBlockTillComplete) Line 1518	C++
- 	UE4Editor-Engine.dll!UWorld::RunTickGroup(ETickingGroup Group, bool bBlockTillComplete) Line 782	C++
- 	UE4Editor-Engine.dll!UWorld::Tick(ELevelTick TickType, float DeltaSeconds) Line 1535	C++
- 	UE4Editor-UnrealEd.dll!UEditorEngine::Tick(float DeltaSeconds, bool bIdleMode) Line 1638	C++
+
+//////////////////////////////////connect
+ 	UE4Editor-OnlineSubsystemUtils.dll!UIpConnection::InitLocalConnection(UNetDriver * InDriver, FSocket * InSocket, const FURL & InURL, EConnectionState InState, int InMaxPacket, int InPacketOverhead) Line 63	C++
+>	UE4Editor-OnlineSubsystemUtils.dll!UIpNetDriver::InitConnect(FNetworkNotify * InNotify, const FURL & ConnectURL, FString & Error) Line 477	C++
+ 	UE4Editor-Engine.dll!UPendingNetGame::InitNetDriver() Line 53	C++
+ 	UE4Editor-Engine.dll!UEngine::Browse(FWorldContext & WorldContext, FURL URL, FString & Error) Line 11896	C++
+ 	UE4Editor-Engine.dll!UEngine::TickWorldTravel(FWorldContext & Context, float DeltaSeconds) Line 12074	C++
+ 	UE4Editor-UnrealEd.dll!UEditorEngine::Tick(float DeltaSeconds, bool bIdleMode) Line 1610	C++
  	UE4Editor-UnrealEd.dll!UUnrealEdEngine::Tick(float DeltaSeconds, bool bIdleMode) Line 407	C++
  	UE4Editor.exe!FEngineLoop::Tick() Line 4257	C++
  	[Inline Frame] UE4Editor.exe!EngineTick() Line 62	C++
- 	UE4Editor.exe!GuardedMain(const wchar_t * CmdLine, HINSTANCE__ * hInInstance, HINSTANCE__ * hPrevInstance, int nCmdShow) Line 173	C++
- 	UE4Editor.exe!WinMain(HINSTANCE__ * hInInstance, HINSTANCE__ * hPrevInstance, char * __formal, int nCmdShow) Line 265	C++
- 	[External Code]	
 
 ```
