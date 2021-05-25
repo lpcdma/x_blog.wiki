@@ -33,7 +33,6 @@ https://docs.unrealengine.com/latest/INT/Gameplay/Networking/Blueprints/index.ht
 ```
 ### 五. 发送过程
 1. 
-2. UNetConnection::FlushNet->UIpNetDriver::LowLevelSend
 ```
 >	UE4Editor-Engine.dll!UNetConnection::SendRawBunch(FOutBunch & Bunch, bool InAllowMerge) Line 2448	C++
  	UE4Editor-Engine.dll!UChannel::SendRawBunch(FOutBunch * OutBunch, bool Merge) Line 1227	C++
@@ -59,3 +58,5 @@ https://docs.unrealengine.com/latest/INT/Gameplay/Networking/Blueprints/index.ht
  	[Inline Frame] UE4Editor.exe!EngineTick() Line 62	C++
 
 ```
+2. UNetConnection::FlushNet->UIpNetDriver::LowLevelSend
+3. FPlatformAtomics::InterlockedCompareExchangePointer 添加对象到全局表
