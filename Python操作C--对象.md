@@ -1,5 +1,8 @@
 # PyDroid破解
-1. 定位exit函数
+1. 定位exit函数,lldb&调试环境变量
+```
+settings set target.env-vars LD_LIBRARY_PATH=/data/local/tmp/xpython/aarch64-linux-android/lib:/data/local/tmp/xpython
+```
 2. 找到目标函数
 ![image](https://github.com/lpcdma/x_blog/assets/2943003/d6782361-ed64-47b8-9f83-cdd758035388)
 3. 找到目标函数中getenv上部分代码patch掉
