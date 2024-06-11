@@ -1,3 +1,10 @@
+# PyDroid破解
+1. 定位exit函数
+2. 找到目标函数
+![image](https://github.com/lpcdma/x_blog/assets/2943003/d6782361-ed64-47b8-9f83-cdd758035388)
+3. 找到目标函数中getenv上部分代码patch掉
+![image](https://github.com/lpcdma/x_blog/assets/2943003/8028f898-2110-4d17-8382-0c7828f99971)
+
 # python代码
 ```
 #loadso.py
