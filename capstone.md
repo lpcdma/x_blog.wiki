@@ -1,5 +1,6 @@
 # Android 编译
 
+BUILD_SHARED_LIBS动静态库开关
 ```
 "D:\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
   "-HC:\\Users\\john\\Desktop\\tmpdir\\capstone" ^
