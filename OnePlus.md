@@ -6,3 +6,5 @@
 https://onepluscommunityserver.com/list/Unbrick_Tools/
 
 https://gitee.com/mouzei/bff
+
+https://xdaforums.com/t/12r-ace-3-edl-downloadtool-to-restore-your-device-to-oxygenos-coloros.4654245/
