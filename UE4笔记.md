@@ -87,5 +87,8 @@ pActorCpt->RegisterComponent();
 
 ### pak资源解包[CUE4Parse](https://github.com/FabianFG/CUE4Parse)
 ### UE3 Code [unrealengine3](https://github.com/luoxz-ai/unrealengine3)
+### 版本获取
+![image](https://github.com/user-attachments/assets/b2644bb3-33ce-4860-a117-1bace6ca1ba2)
+
 
 
