@@ -30,3 +30,40 @@
 
 ```
 ### LLVM
+
+### lldb pyton laod pdb
+```
+# 无法单独加载pdb只能通过加载可执行文件和pdb同目录的方式加载
+import sys
+sys.path.append('C:\\Users\\john\\Downloads\\LLVM-19.1.0-Windows-X64\\lib\\site-packages')
+import lldb
+
+debugger = lldb.SBDebugger.Create()
+
+target = debugger.CreateTarget("C:\\Users\\john\\Desktop\\un1\\lldb_test\\x64\\Debug\\lldb_test.exe")
+
+module_count = target.GetNumModules()
+
+print(module_count)
+
+for i in range(module_count):
+    module = target.GetModuleAtIndex(i)
+    print(module.GetTypes().GetSize())
+    person = module.FindFirstType("Person")
+
+    print("Methods:")
+    functions = person.GetNumberOfMemberFunctions()
+    print(functions)
+    for i in range(person.GetNumberOfMemberFunctions()):
+        method = person.GetMemberFunctionAtIndex(i)
+        print(f"Name: {method.GetName()}")
+    print("Fields:")
+    fields = person.GetNumberOfFields()
+    print(fields)
+    for i in range(person.GetNumberOfFields()):
+        field = person.GetFieldAtIndex(i)
+        print(dir(field))
+        print(f"Name: {field.GetName()}, Offset: {field.GetOffsetInBytes()}")
+
+
+```
