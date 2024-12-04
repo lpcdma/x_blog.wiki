@@ -1,3 +1,4 @@
+###  Win10中文乱码
 1. help->Edit Custom VM Options
     当前打开的配置文件-Dfile.encoding=UTF-8
 2. 文件编码file encodeing
