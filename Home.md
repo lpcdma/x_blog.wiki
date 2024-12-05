@@ -1,1 +1,1 @@
-Welcome to the x_blog wiki!
+年纪大了，越来越多的东西记不住了
