@@ -1,4 +1,4 @@
-###Bypass hello 15
+### Bypass hello 15
 ```
 1. 克隆https://github.com/kitty915/palera1n-mod
 2. 替换https://static.palera.in/legacy/deps/
