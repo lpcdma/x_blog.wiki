@@ -1,5 +1,6 @@
 ### mongodb
 ```
+apt install libssl-dev
 wget https://github.com/mongodb/mongo-c-driver/releases/download/1.30.0/mongo-c-driver-1.30.0.tar.gz
 cmake .. -DCMAKE_INSTALL_PREFIX=/tmp/local
 $(LUA_CLIB_PATH)/mongo.so : 3rd/lua-mongo/bson.c 3rd/lua-mongo/bsontype.c 3rd/lua-mongo/bulkoperation.c 3rd/lua-mongo/client.c 3rd/lua-mongo/collection.c 3rd/lua-mongo/cursor.c 3rd/lua-mongo/database.c 3rd/lua-mongo/flags.c 3rd/lua-mongo/gridfs.c 3rd/lua-mongo/gridfsfile.c 3rd/lua-mongo/gridfsfilelist.c 3rd/lua-mongo/main.c 3rd/lua-mongo/objectid.c 3rd/lua-mongo/readprefs.c 3rd/lua-mongo/util.c | $(LUA_CLIB_PATH)
