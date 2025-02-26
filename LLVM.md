@@ -28,6 +28,13 @@
   -DCROSS_TOOLCHAIN_FLAGS_NATIVE='-DCMAKE_C_COMPILER=cc;-DCMAKE_CXX_COMPILER=c++' \
   -GNinja
 
+//debug
+command alias cmd platform shell
+platform select remote-android
+platform connect connect://localhost:30333
+cmd ps -A | grep cf 
+platform process attach -p 
+
 ```
 ### LLVM
 
