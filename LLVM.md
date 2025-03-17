@@ -74,3 +74,31 @@ for i in range(module_count):
 
 
 ```
+
+### NDK Cmake
+```
+"D:\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HD:\\tmp2\\mywork\\uam\\ue4ss\\RE-UE4SS_Droid" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=21" ^
+  "-DANDROID_PLATFORM=android-21" ^
+  "-DANDROID_ABI=arm64-v8a" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=arm64-v8a" ^
+  "-DANDROID_NDK=D:\\Android\\android-ndk-r25c" ^
+  "-DCMAKE_ANDROID_NDK=D:\\Android\\android-ndk-r25c" ^
+  "-DCMAKE_TOOLCHAIN_FILE=D:\\Android\\android-ndk-r25c\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=D:\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_CXX_FLAGS=-std=c++2a" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=D:\\tmp2\\mywork\\uam\\ue4ss\\XBuild" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=D:\\tmp2\\mywork\\uam\\ue4ss\\XBuild" ^
+  "-DCMAKE_BUILD_TYPE=Debug" ^
+  "-DRC_FORCE_ALL_STATIC_LIBS=" ^
+  "-DCAPSTONE_ARCHITECTURE_DEFAULT=ON" ^
+  "-DANDROID_LD=lld" ^
+  "-DANDROID=1" ^
+  "-DANDROID_STL=c++_static" ^
+  "-BD:\\tmp2\\mywork\\uam\\ue4ss\\XBuild" ^
+  -GNinja
+
+```
