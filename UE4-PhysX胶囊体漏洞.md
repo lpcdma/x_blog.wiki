@@ -23,6 +23,7 @@ struct PxGeometryType
     {
         char pad_30[0x98];
         uint32_t type;
+//PxCapsuleGeometry
         float radius;
         float halfHeight;
     };
