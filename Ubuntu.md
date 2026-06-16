@@ -23,3 +23,9 @@ sudo apt install gnome-session gnome-terminal -y
 sudo apt install ubuntu-desktop-minimal gnome-terminal -y
 sudo apt install ubuntu-desktop -y 
 ```
+### planB
+```
+sudo apt install xfce4 xfce4-goodies -y
+echo "xfce4-session" > ~/.xsession
+sudo systemctl restart xrdp 
+```
