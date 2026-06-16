@@ -22,18 +22,21 @@ sudo apt install gnome-core gnome-terminal -y
 sudo apt install gnome-session gnome-terminal -y
 sudo apt install ubuntu-desktop-minimal gnome-terminal -y
 sudo apt install ubuntu-desktop -y 
+#GNOME原版，配置复杂，黑屏等
 ```
 ### planB
 ```
 sudo apt install xfce4 xfce4-goodies -y
 echo "xfce4-session" > ~/.xsession
 sudo systemctl restart xrdp 
+#最优解，内存还是要1G左右
 ```
 ### planC
 ```
 sudo apt install lxqt-core qterminal -y
 echo "startlxqt" > ~/.xsession
 sudo systemctl restart xrdp 
+#内存1G以下也可以，不支持中文，需要自己安装
 ```
 
 ### 安装字体与浏览器
