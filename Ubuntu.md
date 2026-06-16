@@ -35,3 +35,13 @@ sudo apt install lxqt-core qterminal -y
 echo "startlxqt" > ~/.xsession
 sudo systemctl restart xrdp 
 ```
+
+### 安装字体与浏览器
+```
+sudo apt install fonts-wqy-zenhei fonts-wqy-microhei fonts-noto-cjk -y
+
+# 2. 刷新系统的字体缓存，让新安装的字体立即生效
+fc-cache -fv 
+
+sudo apt install falkon
+```
