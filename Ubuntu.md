@@ -29,3 +29,9 @@ sudo apt install xfce4 xfce4-goodies -y
 echo "xfce4-session" > ~/.xsession
 sudo systemctl restart xrdp 
 ```
+### planC
+```
+sudo apt install lxqt-core qterminal -y
+echo "startlxqt" > ~/.xsession
+sudo systemctl restart xrdp 
+```
