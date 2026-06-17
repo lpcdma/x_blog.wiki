@@ -1,4 +1,5 @@
 ### 安装远程桌面
+#### 共有命令
 ```
 sudo apt update && sudo apt upgrade -y
 
@@ -15,7 +16,7 @@ sudo adduser xrdp ssl-cert
 sudo systemctl restart xrdp
 sudo systemctl enable xrdp 
 ```
-### planA
+#### planA
 ```
 
 sudo apt install ubuntu-desktop-minimal gnome-terminal -y
@@ -28,14 +29,14 @@ sudo apt install ubuntu-desktop-minimal gnome-terminal -y
 sudo apt install ubuntu-desktop -y 
 #GNOME原版，配置复杂，黑屏等
 ```
-### planB
+#### planB
 ```
 sudo apt install xfce4 xfce4-goodies -y
 echo "xfce4-session" > ~/.xsession
 sudo systemctl restart xrdp 
 #最优解，内存还是要1G左右
 ```
-### planC
+#### planC
 ```
 sudo apt install lxqt-core qterminal -y
 echo "startlxqt" > ~/.xsession
