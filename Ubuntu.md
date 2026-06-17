@@ -19,7 +19,6 @@ sudo systemctl enable xrdp
 ```
 #### planA
 ```
-
 sudo apt install ubuntu-desktop-minimal gnome-terminal -y
 
 echo "gnome-session" > ~/.xsession
