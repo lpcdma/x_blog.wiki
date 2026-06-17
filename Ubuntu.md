@@ -27,6 +27,7 @@ sudo apt install gnome-core gnome-terminal -y
 sudo apt install gnome-session gnome-terminal -y
 sudo apt install ubuntu-desktop-minimal gnome-terminal -y
 sudo apt install ubuntu-desktop -y 
+sudo systemctl restart xrdp
 #GNOME原版，配置复杂，黑屏等
 ```
 #### planB
