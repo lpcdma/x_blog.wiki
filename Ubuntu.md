@@ -44,7 +44,7 @@ sudo systemctl restart xrdp
 #内存1G以下也可以，不支持中文，需要自己安装
 ```
 
-### 安装字体与浏览器
+#### 安装字体与浏览器
 ```
 sudo apt install fonts-wqy-zenhei fonts-wqy-microhei fonts-noto-cjk -y
 # 刷新系统的字体缓存，让新安装的字体立即生效
