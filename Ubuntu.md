@@ -1,4 +1,6 @@
 ### 安装远程桌面
+先执行共有命令更新、修改缓存、安装xrdp;从planA\B\C选择一种
+（建议选择B，1G内存选C同时需要安装字体）
 #### 共有命令
 ```
 sudo apt update && sudo apt upgrade -y
