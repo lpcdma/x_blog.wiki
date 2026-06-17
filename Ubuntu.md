@@ -9,14 +9,16 @@ sudo swapon /swapfile
 
 echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 
-sudo apt install ubuntu-desktop-minimal gnome-terminal -y
-
 sudo apt install xrdp -y
 
 sudo adduser xrdp ssl-cert
 echo "gnome-session" > ~/.xsession
 sudo systemctl restart xrdp
 sudo systemctl enable xrdp 
+```
+### planA
+```
+sudo apt install ubuntu-desktop-minimal gnome-terminal -y
 
 sudo apt install gnome-core gnome-terminal -y 
 sudo apt install gnome-session gnome-terminal -y
