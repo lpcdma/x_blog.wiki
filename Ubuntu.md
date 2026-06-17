@@ -49,7 +49,6 @@ sudo systemctl restart xrdp
 sudo apt install fonts-wqy-zenhei fonts-wqy-microhei fonts-noto-cjk -y
 
 # 2. 刷新系统的字体缓存，让新安装的字体立即生效
-fc-cache -fv 
-
+fc-cache -fv
 sudo apt install falkon
 ```
