@@ -52,3 +52,23 @@ sudo apt install fonts-wqy-zenhei fonts-wqy-microhei fonts-noto-cjk -y
 fc-cache -fv
 sudo apt install falkon
 ```
+#### 使用几天后服务器日志异常处理
+```
+# 1. 确保以 root 身份手动创建这两个日志文件
+sudo touch /var/log/xrdp.log
+sudo touch /var/log/xrdp-sesman.log
+
+# 2. 将文件的所有者和所属组强制更改为 xrdp
+sudo chown xrdp:xrdp /var/log/xrdp.log
+sudo chown xrdp:xrdp /var/log/xrdp-sesman.log
+
+# 3. 赋予充足的读写权限
+sudo chmod 644 /var/log/xrdp.log
+sudo chmod 644 /var/log/xrdp-sesman.log
+
+# 4. 重新启动 xrdp 服务
+sudo systemctl restart xrdp
+
+# 5. 再次查看状态
+sudo systemctl status xrdp
+```
