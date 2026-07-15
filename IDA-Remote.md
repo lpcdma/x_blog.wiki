@@ -43,3 +43,40 @@ nohup env \
 
 echo $! > /data/workspace/ida-ls-mcp.pid
 ```
+
+```
+cd /data/workspace/ghidra-mcp
+set -a
+. /data/workspace/ghidra-mcp/.env
+set +a
+
+export GHIDRA_MCP_URL=http://127.0.0.1:8089
+export GHIDRA_DEBUGGER_URL=http://127.0.0.1:8099
+export UV_CACHE_DIR=/data/workspace/.uv-cache
+export GHIDRA_MCP_ALLOWED_HOSTS=21.139.194.185
+
+nohup /data/workspace/ghidra-mcp-venv/bin/uv run \
+  --directory /data/workspace/ghidra-mcp \
+  bridge-mcp-ghidra \
+  --transport streamable-http \
+  --mcp-host 0.0.0.0 \
+  --mcp-port 8081 \
+  > /data/workspace/ghidra-mcp/logs/bridge-http-8081.log 2>&1 &
+```
+
+```
+export JAVA_HOME=/data/workspace/jdk-25.0.3+9
+export PATH=/data/workspace/jdk-25.0.3+9/bin:$PATH
+
+nohup /root/ghidra_12.1.2_PUBLIC/support/launch.sh \
+  fg \
+  jdk \
+  Ghidra-Headless \
+  4G \
+  "" \
+  com.xebyte.headless.GhidraMCPHeadlessServer \
+  --bind 0.0.0.0 \
+  --port 8089 \
+  --file /bin/ls \
+  > /data/workspace/ghidra-mcp/logs/headless-ls-8089.log 2>&1 &
+```
